@@ -1,0 +1,5 @@
+# Ignore large dataset
+dailyclimate.csv
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
